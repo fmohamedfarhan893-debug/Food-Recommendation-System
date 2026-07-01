@@ -1,0 +1,20 @@
+Food,Calories,Protein,Carbs,Fat,Goal
+Idli,58,2,12,0.4,Maintain
+Sambar,80,4,10,2,Maintain
+Oats,150,5,27,3,Weight Loss
+Apple,95,0.5,25,0.3,Weight Loss
+Green Tea,2,0,0,0,Weight Loss
+Brown Rice,216,5,45,2,Weight Loss
+Grilled Chicken,220,35,0,5,Weight Loss
+Salad,50,2,10,0.5,Weight Loss
+Soup,90,3,15,2,Weight Loss
+Chapati,120,3,22,2,Maintain
+Rice,205,4,45,0.4,Weight Gain
+Chicken,239,27,0,14,Weight Gain
+Banana,105,1,27,0.4,Weight Gain
+Milk,150,8,12,8,Weight Gain
+Egg,78,6,1,5,Weight Gain
+Paneer,265,18,6,20,Weight Gain
+Curd,98,5,4,4,Maintain
+Dal,198,11,34,1,Maintain
+Vegetables,70,3,12,0.5,Maintain
